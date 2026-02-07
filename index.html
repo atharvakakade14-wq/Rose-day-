@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Rose Day 🌹</title>
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to bottom, #ffdde1, #ee9ca7);
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+.card {
+  background: rgba(255,255,255,0.2);
+  border-radius: 20px;
+  padding: 25px;
+  margin-top: 30px;
+}
+button {
+  margin-top: 20px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 30px;
+  background: #ff4d6d;
+  color: white;
+  font-size: 16px;
+}
+.hidden {
+  display: none;
+}
+</style>
+</head>
+
+<body>
+<h1>🌹 Happy Rose Day 🌹</h1>
+
+<div class="card">
+  <h2>Hey Suzieee 💖</h2>
+  <p>This rose isn’t just a flower…  
+  it’s a small message from someone who smiles whenever you do 😊</p>
+
+  <button onclick="showQuote()">Tap for a surprise 🌹</button>
+
+  <p id="quote" class="hidden"></p>
+</div>
+
+<script>
+const quotes = [
+  "Some people feel like sunshine… you feel like a whole rose garden 🌹",
+  "If smiles were roses, yours would be the rarest one 💖",
+  "Hey Suzieee, this rose comes with unlimited smiles 😊",
+  "Not saying this rose is special… but I chose it for you 😉"
+];
+
+function showQuote() {
+  const q = document.getElementById("quote");
+  q.innerText = quotes[Math.floor(Math.random() * quotes.length)];
+  q.classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
